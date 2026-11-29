@@ -177,3 +177,12 @@ All build scripts are written with the
     See the License for the specific language governing permissions and
     limitations under the License.
 
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：google/iosched（已归档，末次提交 2023-01）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：架构深读素材；按「已定格上游」口径研究
