@@ -186,3 +186,5 @@ All build scripts are written with the
 - 上游：google/iosched（已归档，末次提交 2023-01）
 - 许可：Apache-2.0（归外，可按许可对外服务）
 - 保存定位：架构深读素材；按「已定格上游」口径研究
+- 保存价值：Google 官方示例 App：教学性架构与生产工程定位差异的样本
+- 利用方案：深读（示例与生产的边界）；考题已提炼
