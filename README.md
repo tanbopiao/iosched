@@ -188,3 +188,9 @@ All build scripts are written with the
 - 保存定位：架构深读素材；按「已定格上游」口径研究
 - 保存价值：Google 官方示例 App：教学性架构与生产工程定位差异的样本
 - 利用方案：深读（示例与生产的边界）；考题已提炼
+
+
+## Preservation note
+
+This repository is a preservation fork of google/iosched. The upstream project has been archived and is no longer actively maintained; This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
